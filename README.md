@@ -136,8 +136,8 @@ Each directory entry is 32 bytes:
 
 ## Related
 
-- [6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
-- [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the firmware whose filesystem this tool writes
+- [AC6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
+- [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the firmware whose filesystem this tool writes
 - [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) — mount an image built here as the emulator's CF card
 - [bastok](https://github.com/AC6502/AC6502-BASTOK) — produces the `.prg` / `.bas` images you put on a disk (its token table differs between BIOS 1.x and 2.x)
 - [6502-DOCS](https://github.com/acwright/6502-DOCS) — the documentation site: the cross-development guide and the storage chapter
