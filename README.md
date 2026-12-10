@@ -1,6 +1,6 @@
 # cffs
 
-A CLI tool for creating and managing CompactFlash filesystem images for the [AC6502](https://github.com/acwright/6502-ACE) family of computer systems.
+A CLI tool for creating and managing CompactFlash filesystem images for the [AC6502](https://github.com/AC6502/AC6502-ACE) family of computer systems.
 
 The card is divided into up to **256 "disk" banks of 1 MB each** (2048 sectors × 512 bytes), for a maximum usable capacity of **256 MB**. Each disk is an independent flat filesystem: a single 512-byte directory sector (holding up to 16 entries in 8.3 filename format) followed by contiguous data sectors. Disk 0 is the default; other commands target a disk with the `--disk` / `-d` flag. This mirrors `DISK n` in BIOS BASIC (and `#NN` in the BIOS 1.x Monitor).
 
@@ -98,7 +98,7 @@ These BASIC commands read and write the files, on the disk selected with `DISK n
 
 Filenames are 8.3, and a file is at most 65,535 bytes (its size is 16-bit), which is
 also the most `VLOAD` can place. See the BIOS's
-[CompactFlash Storage](https://github.com/acwright/6502-BIOS#compactflash-storage)
+[CompactFlash Storage](https://github.com/AC6502/AC6502-BIOS#compactflash-storage)
 section and the guide's [Storage](https://acwright.github.io/6502-DOCS/using/storage) chapter.
 
 ### Development
@@ -136,10 +136,10 @@ Each directory entry is 32 bytes:
 
 ## Related
 
-- [6502-ACE](https://github.com/acwright/6502-ACE) — the hardware, and the index of the whole family
-- [6502-BIOS](https://github.com/acwright/6502-BIOS) — the firmware whose filesystem this tool writes
+- [6502-ACE](https://github.com/AC6502/AC6502-ACE) — the hardware, and the index of the whole family
+- [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) — the firmware whose filesystem this tool writes
 - [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) — mount an image built here as the emulator's CF card
-- [bastok](https://github.com/acwright/bastok) — produces the `.prg` / `.bas` images you put on a disk (its token table differs between BIOS 1.x and 2.x)
+- [bastok](https://github.com/AC6502/AC6502-BASTOK) — produces the `.prg` / `.bas` images you put on a disk (its token table differs between BIOS 1.x and 2.x)
 - [6502-DOCS](https://github.com/acwright/6502-DOCS) — the documentation site: the cross-development guide and the storage chapter
 
 ## License

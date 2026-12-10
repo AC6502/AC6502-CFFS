@@ -18,9 +18,9 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/acwright/cffs.git"
+    "url": "git+https://github.com/AC6502/AC6502-CFFS.git"
   },
-  "homepage": "https://github.com/acwright/cffs",
+  "homepage": "https://github.com/AC6502/AC6502-CFFS",
   "dependencies": {
     "commander": "^14.0.3"
   },
