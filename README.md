@@ -98,24 +98,12 @@ also the most `VLOAD` can place. See the guide's [Storage](https://docs.ac6502.o
 To make the `.prg` from a BASIC listing, use [bastok](https://github.com/AC6502/AC6502-BASTOK). The
 [AC6502 Emulator](https://github.com/AC6502/AC6502-EMULATOR) mounts an image built here as its CF card.
 
-## Building from source
-
-```bash
-npm install
-npm run build
-```
-
-The compiled output is written to the `dist/` directory; run it with `node dist/cli.js` or `npx cffs`. To run
-directly from TypeScript without compiling:
-
-```bash
-npm run dev -- <command> [options]
-```
-
 ## More in this repository
 
 - **[docs/FORMAT.md](docs/FORMAT.md):** the image format: the disk banks, the directory sector and its 32-byte
   entries.
+- **[docs/CONTRIBUTING.md](docs/CONTRIBUTING.md):** building and running `cffs` from source, and the checks and
+  conventions for a change.
 
 AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
 [the family in the docs](https://docs.ac6502.org/family/).
