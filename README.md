@@ -83,7 +83,7 @@ disk-full guard. The chosen disk must also exist within the image's size.
 
 ### On the machine
 
-The format is the same in BIOS 1.x and 2.0, so an image built here works with both.
+The format is the same in BIOS 1.x and 2.x, so an image built here works with both.
 These BASIC commands read and write the files, on the disk selected with `DISK n`:
 
 | Command | What it does |
@@ -91,7 +91,7 @@ These BASIC commands read and write the files, on the disk selected with `DISK n
 | `DIR`, `DISK n`, `DEL "name"`, `FORMAT` | List, select, delete and erase, as the tool's `list`, `--disk`, `remove` and `clear` do |
 | `LOAD "name"` / `SAVE "name"` | A tokenized BASIC program image at `$0800`, with no header (bastok's `.prg`) |
 | `BLOAD addr,"name"` / `BSAVE addr,len,"name"` | Raw bytes at any address |
-| `VLOAD "name",addr` | **BIOS 2.0:** copies a file into PICOVDP video memory at `addr`, exactly its length |
+| `VLOAD "name",addr` | **BIOS 2.x:** copies a file into PICOVDP video memory at `addr`, exactly its length |
 
 Filenames are 8.3, and a file is at most 65,535 bytes (its size is 16-bit), which is
 also the most `VLOAD` can place. See the guide's [Storage](https://docs.ac6502.org/using/storage) chapter.
