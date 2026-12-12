@@ -94,7 +94,7 @@ These BASIC commands read and write the files, on the disk selected with `DISK n
 | `VLOAD "name",addr` | **BIOS 2.x:** copies a file into PICOVDP video memory at `addr`, exactly its length |
 
 Filenames are 8.3, and a file is at most 65,535 bytes (its size is 16-bit), which is
-also the most `VLOAD` can place. See the guide's [Storage](https://docs.ac6502.org/using/storage) chapter.
+also the most `VLOAD` can place. See the guide's [Storage](https://docs.ac6502.org/ace/using/storage) chapter.
 To make the `.prg` from a BASIC listing, use [bastok](https://github.com/AC6502/AC6502-BASTOK). The
 [AC6502 Emulator](https://github.com/AC6502/AC6502-EMULATOR) mounts an image built here as its CF card.
 
@@ -105,8 +105,7 @@ To make the `.prg` from a BASIC listing, use [bastok](https://github.com/AC6502/
 - **[docs/CONTRIBUTING.md](docs/CONTRIBUTING.md):** building and running `cffs` from source, and the checks and
   conventions for a change.
 
-AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
-[the family in the docs](https://docs.ac6502.org/family/).
+AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org).
 
 ## License
 
